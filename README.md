@@ -1,5 +1,7 @@
 # Resistance Bot
 
+<div align="center">
+
 [![GitHub stars](https://img.shields.io/github/stars/Iankulani/resistance_bot?style=for-the-badge&logo=github)](https://github.com/Iankulani/resistance_bot/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/Iankulani/resistance_bot?style=for-the-badge&logo=github)](https://github.com/Iankulani/resistance_bot/network)
 [![GitHub watchers](https://img.shields.io/github/watchers/Iankulani/resistance_bot?style=for-the-badge&logo=github)](https://github.com/Iankulani/resistance_bot/watchers)
@@ -15,6 +17,8 @@
 [![Linux](https://img.shields.io/badge/Linux-Supported-black?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/Iankulani/resistance_bot)
 [![macOS](https://img.shields.io/badge/macOS-Supported-lightgrey?style=for-the-badge&logo=apple&logoColor=black)](https://github.com/Iankulani/resistance_bot)
 [![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Red%20Team-purple?style=for-the-badge&logo=hackthebox&logoColor=white)](https://github.com/Iankulani/resistance_bot)
+
+</div>
 
 Resistance Bot is a next-generation cybersecurity command-and-control framework engineered for professional penetration testers and red teams. This unified platform empowers operators to dispatch encrypted commands and receive real-time intelligence through a wide array of popular messaging ecosystems, including Discord, Whats App, Telegram, Signal, Google Chat, and Slack, as well as a centralized web application dashboard.
 
