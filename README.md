@@ -44,6 +44,6 @@ python resistance_bot.py
 ```bash
 ```
 
-# Star History
+# 🌠 Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=Iankulani/resistance_bot&type=Date)](https://star-history.com/#Iankulani/resistance_bot&Date)
